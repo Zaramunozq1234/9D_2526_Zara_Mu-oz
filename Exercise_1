@@ -1,0 +1,9 @@
+#9D Zara Muñoz Q (05/09/25)
+#Exercise 1
+age = 15
+name = " Zara "
+first_and_last_name = "Muñoz Quintero"
+counter = 0
+counter += 1
+greeting = "Hello"
+print(greeting + name + first_and_last_name)
